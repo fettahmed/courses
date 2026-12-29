@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mes courses</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1f7a4d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mes courses">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><h1>Mes courses</h1><p>La liste à cocher au magasin.</p></header>
+  <form id="ajout"><input id="texte" placeholder="Ajouter un article" aria-label="Nouvel article" autocomplete="off" enterkeyhint="done" maxlength="200"><button class="fort">Ajouter</button></form>
+  <p id="vide">Ta liste est vide.<br>Écris ton premier article au-dessus.</p>
+  <section id="blocReste" hidden><h2 id="titreReste"></h2><ul id="reste"></ul></section>
+  <p id="fini" hidden>Tout est dans le panier 🎉</p>
+  <section id="blocPanier" hidden><h2 id="titrePanier"></h2><ul id="panier"></ul><button id="vider">Retirer les articles cochés</button></section>
+  <footer>
+    <button id="envoyer">Envoyer la liste</button>
+    <button id="partager">Partager l'appli</button>
+    <button id="sauver">Sauvegarder</button>
+    <label class="bouton">Restaurer<input type="file" id="restaurer" accept="application/json,.json"></label>
+  </footer>
+</main>
+<div id="bulle" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
